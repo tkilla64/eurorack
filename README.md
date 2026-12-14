@@ -9,6 +9,10 @@ https://www.youtube.com/c/MeeBilt
 3340-vco:  
 Voltage Controlled Oscillator based on the AS3340.
 
+707-drums:  
+707 Drums is a Eurorack module that emulates the unique TR-707 Drum voices. The cymbals are not included.
+[Link to separate repo](https://github.com/tkilla64/707drums)
+
 909-clap:  
 TR-909 handclap based on the Hex Inverter NeinOhNein Clap with all mods included. 
 
